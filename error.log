@@ -1,0 +1,81 @@
+2026-03-19T09:04:18.781Z: TypeError: next is not a function
+    at model.<anonymous> (C:\Users\nency\Desktop\Employee-leave-system\backend\models\Employee.js:23:3)
+    at async Kareem.execPre (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\kareem\index.js:70:24)
+    at async model.$__save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:376:5)
+    at async model.save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:642:5)
+    at async C:\Users\nency\Desktop\Employee-leave-system\backend\routes\authRoutes.js:33:5
+2026-03-19T09:04:46.456Z: TypeError: next is not a function
+    at model.<anonymous> (C:\Users\nency\Desktop\Employee-leave-system\backend\models\Employee.js:23:3)
+    at async Kareem.execPre (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\kareem\index.js:70:24)
+    at async model.$__save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:376:5)
+    at async model.save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:642:5)
+    at async C:\Users\nency\Desktop\Employee-leave-system\backend\routes\authRoutes.js:33:5
+2026-03-19T09:07:53.305Z: TypeError: next is not a function
+    at model.<anonymous> (C:\Users\nency\Desktop\Employee-leave-system\backend\models\Employee.js:23:3)
+    at async Kareem.execPre (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\kareem\index.js:70:24)
+    at async model.$__save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:376:5)
+    at async model.save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:642:5)
+    at async C:\Users\nency\Desktop\Employee-leave-system\backend\routes\authRoutes.js:33:5
+2026-03-19T09:08:51.653Z: TypeError: next is not a function
+    at model.<anonymous> (C:\Users\nency\Desktop\Employee-leave-system\backend\models\Employee.js:23:3)
+    at async Kareem.execPre (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\kareem\index.js:70:24)
+    at async model.$__save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:376:5)
+    at async model.save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:642:5)
+    at async C:\Users\nency\Desktop\Employee-leave-system\backend\routes\authRoutes.js:33:5
+2026-03-19T09:11:51.321Z: TypeError: next is not a function
+    at model.<anonymous> (C:\Users\nency\Desktop\Employee-leave-system\backend\models\Employee.js:23:3)
+    at async Kareem.execPre (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\kareem\index.js:70:24)
+    at async model.$__save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:376:5)
+    at async model.save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:642:5)
+    at async C:\Users\nency\Desktop\Employee-leave-system\backend\routes\authRoutes.js:33:5
+2026-03-19T09:14:39.805Z: TypeError: next is not a function
+    at model.<anonymous> (C:\Users\nency\Desktop\Employee-leave-system\backend\models\Employee.js:23:3)
+    at async Kareem.execPre (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\kareem\index.js:70:24)
+    at async model.$__save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:376:5)
+    at async model.save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:642:5)
+    at async C:\Users\nency\Desktop\Employee-leave-system\backend\routes\authRoutes.js:33:5
+2026-03-19T09:14:51.249Z: TypeError: next is not a function
+    at model.<anonymous> (C:\Users\nency\Desktop\Employee-leave-system\backend\models\Employee.js:23:3)
+    at async Kareem.execPre (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\kareem\index.js:70:24)
+    at async model.$__save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:376:5)
+    at async model.save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:642:5)
+    at async C:\Users\nency\Desktop\Employee-leave-system\backend\routes\authRoutes.js:33:5
+2026-03-19T09:16:57.966Z: TypeError: next is not a function
+    at model.<anonymous> (C:\Users\nency\Desktop\Employee-leave-system\backend\models\Employee.js:23:3)
+    at async Kareem.execPre (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\kareem\index.js:70:24)
+    at async model.$__save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:376:5)
+    at async model.save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:642:5)
+    at async C:\Users\nency\Desktop\Employee-leave-system\backend\routes\authRoutes.js:33:5
+2026-03-19T09:18:20.089Z: TypeError: next is not a function
+    at model.<anonymous> (C:\Users\nency\Desktop\Employee-leave-system\backend\models\Employee.js:23:3)
+    at async Kareem.execPre (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\kareem\index.js:70:24)
+    at async model.$__save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:376:5)
+    at async model.save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:642:5)
+    at async C:\Users\nency\Desktop\Employee-leave-system\backend\routes\authRoutes.js:33:5
+2026-03-19T09:18:28.891Z: TypeError: next is not a function
+    at model.<anonymous> (C:\Users\nency\Desktop\Employee-leave-system\backend\models\Employee.js:23:3)
+    at async Kareem.execPre (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\kareem\index.js:70:24)
+    at async model.$__save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:376:5)
+    at async model.save (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\mongoose\lib\model.js:642:5)
+    at async C:\Users\nency\Desktop\Employee-leave-system\backend\routes\authRoutes.js:33:5
+2026-03-19T11:53:24.968Z: Error: Illegal arguments: string, undefined
+    at _async (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\bcryptjs\umd\index.js:305:15)
+    at C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\bcryptjs\umd\index.js:335:11
+    at new Promise (<anonymous>)
+    at Object.compare (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\bcryptjs\umd\index.js:334:16)
+    at C:\Users\nency\Desktop\Employee-leave-system\backend\routes\authRoutes.js:103:34
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-19T11:53:35.350Z: Error: Illegal arguments: string, undefined
+    at _async (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\bcryptjs\umd\index.js:305:15)
+    at C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\bcryptjs\umd\index.js:335:11
+    at new Promise (<anonymous>)
+    at Object.compare (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\bcryptjs\umd\index.js:334:16)
+    at C:\Users\nency\Desktop\Employee-leave-system\backend\routes\authRoutes.js:103:34
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-03-19T11:53:38.925Z: Error: Illegal arguments: string, undefined
+    at _async (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\bcryptjs\umd\index.js:305:15)
+    at C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\bcryptjs\umd\index.js:335:11
+    at new Promise (<anonymous>)
+    at Object.compare (C:\Users\nency\Desktop\Employee-leave-system\backend\node_modules\bcryptjs\umd\index.js:334:16)
+    at C:\Users\nency\Desktop\Employee-leave-system\backend\routes\authRoutes.js:103:34
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
